@@ -68,6 +68,10 @@ public class SecurityConfig {
                                         "/swagger-ui/**",
                                         "/v3/api-docs",
                                         "/v3/api-docs/**",
+                                        "/bus-station/swagger-ui.html",
+                                        "/bus-station/swagger-ui/**",
+                                        "/bus-station/v3/api-docs",
+                                        "/bus-station/v3/api-docs/**",
                                         "/webjars/**",
                                         "/actuator/**",
                                         "/favicon.ico")
